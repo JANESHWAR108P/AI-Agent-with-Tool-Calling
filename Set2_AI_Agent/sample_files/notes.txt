@@ -1,0 +1,12 @@
+
+Python is a popular and very easy high level  programming language.
+
+Python is used in Artificial Intelligence, Machine Learning, Data Science, and Web Development.
+
+Artificial Intelligence (AI) enables machines to perform tasks that normally require human intelligence.
+
+Machine Learning (ML) is a subset of Artificial Intelligence that allows computers to learn from data.
+
+A calculator is a tool used to perform mathematical operations such as addition, subtraction, multiplication, and division.
+
+AI Agents can use external tools to perform tasks and provide better answers to users.
